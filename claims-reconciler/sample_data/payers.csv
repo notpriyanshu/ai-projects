@@ -1,0 +1,4 @@
+payer_id,payer_name,payer_type
+PAYER-001,Synthetic Payer 1,Commercial
+PAYER-002,Synthetic Payer 2,Medicare
+PAYER-003,Synthetic Payer 3,Medicaid
